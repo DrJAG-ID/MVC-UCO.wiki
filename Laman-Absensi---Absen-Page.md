@@ -1,7 +1,10 @@
 
+<img width="835" height="467" alt="image" src="https://github.com/user-attachments/assets/3852c522-53fa-4ea8-9f2f-0c529324802f" />
+
 Di halaman ini user yang telah melakukan inisialisasi DAN disetujui/approved oleh administrator, dapat mencatatkan absensinya:
 
-<img width="623" height="782" alt="image" src="https://github.com/user-attachments/assets/3c553f78-bf7f-4378-8a09-676447c0c854" />
+<img width="576" height="707" alt="image" src="https://github.com/user-attachments/assets/d28cd828-b0bc-4ba6-b1fc-d2249bc65b51" />
+
 
 * Info header di atas, nama user (contoh Budi Santoso dan ID-nya), paling kanan ada "X" untuk batal dan kembali ke menu awal.
 * Petunjuk pemakaian di pane nomor dua.
