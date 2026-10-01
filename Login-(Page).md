@@ -1,5 +1,6 @@
 # Halaman Login Utama:
-<img width="552" height="736" alt="image" src="https://github.com/user-attachments/assets/45d973d1-83c2-4aad-b8f9-0da2b2114607" />
+
+<img width="364" height="486" alt="image" src="https://github.com/user-attachments/assets/7be487d9-ccfb-400e-b6ff-ef672e505852" />
 
 ## Login user (pilih dari dari salah demo sample)
 * Budi Santoso untuk contoh user yang sudah bisa melakukan absensi dan telah melakukan inisialisasi.
