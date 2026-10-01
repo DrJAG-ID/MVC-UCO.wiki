@@ -54,9 +54,15 @@ Sistem presensi real-life UCO Presence MVC
    <img width="996" height="554" alt="image" src="https://github.com/user-attachments/assets/08cbaf54-5f79-4065-ad89-7cee970a1f38" />
 
 4. Konfigurasi Flask Python Core (Gunicorn Port 35553) & Docker:
-   app.py: Endpoint @app.route('/') (<h1>Hello, World! UCO DEMO </h1>), @app.route('/logindepan'), @app.route('/appsinit'), @app.route('/databsen'), @app.route('/main-absence'), dan @app.route('/init-absence') lengkap dengan penanganan eksepsi dan log debugging.
+
+   app.py: Endpoint @app.route('/') (<h1>Hello, World! UCO DEMO </h1>), 
+   @app.route('/logindepan'), @app.route('/appsinit'), @app.route('/databsen'), @app.route('/main-absence'), dan 
+   @app.route('/init-absence') lengkap dengan penanganan eksepsi dan log debugging.
+   
    docker-compose.yml: Konfigurasi YAML Docker untuk port 35553:35553.
+   
    Dockerfile, gunicorn_config.py, requirements.txt, test_app.py, dan dataabsen.sql.
+   
    Konsol interaktif dalam aplikasi untuk menguji langsung endpoint dan mengekspor file SQL.
    
    <img width="1006" height="415" alt="image" src="https://github.com/user-attachments/assets/61d3661e-da8c-4520-882e-d035757db666" />
