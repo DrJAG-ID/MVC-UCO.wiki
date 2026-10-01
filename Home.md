@@ -55,7 +55,7 @@ Sistem presensi real-life UCO Presence MVC
 
 4. Konfigurasi Flask Python Core (Gunicorn Port 35553) & Docker:
 
-   app.py: ``Endpoint @app.route('/') (<h1>Hello, World! UCO DEMO </h1>), 
+   `app.py: Endpoint @app.route('/') (<h1>Hello, World! UCO DEMO </h1>), 
    @app.route('/logindepan'), @app.route('/appsinit'), @app.route('/databsen'), @app.route('/main-absence'), dan 
    @app.route('/init-absence') lengkap dengan penanganan eksepsi dan log debugging.`
    
